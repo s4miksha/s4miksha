@@ -2,7 +2,7 @@
 
 **AI security · Application & API security · Building agentic AI in production**
 
-I build and run AI products end to end at Otomeyt AI in Bengaluru: LLM pipelines and agents,
+I build and run AI products end to end in Bengaluru: LLM pipelines and agents,
 Next.js/React frontends, Python/FastAPI services and AWS infrastructure.
 MCA in cybersecurity and ethical hacking, PES University.
 
