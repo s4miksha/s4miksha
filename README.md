@@ -1,38 +1,38 @@
 ## Samiksha Tudayekar
 
-**Software engineer · Application & API security**
+**AI security · Application & API security · Building agentic AI in production**
 
-I build and operate a production SaaS platform end to end — Next.js/React frontend,
-Python/FastAPI services, AWS infrastructure — at Otomeyt AI in Bengaluru.
+I build and run AI products end to end at Otomeyt AI in Bengaluru: LLM pipelines and agents,
+Next.js/React frontends, Python/FastAPI services and AWS infrastructure.
 MCA in cybersecurity and ethical hacking, PES University.
 
-I'm moving toward application security engineering, with a focus on **API authorization
-and cloud configuration risk**. Most of what I publish here comes out of securing
-systems I built myself.
+I work where AI engineering meets application security: **how AI agents get attacked, and how
+to build them so they stay safe even when the model is fooled.** Most of what I publish here
+comes out of securing systems I built myself.
 
-### Currently building
+### Projects
 
-- **`fastapi-authz-probe`** — a pytest harness that reads an OpenAPI schema, discovers every
-  endpoint, and tests each one with two users' credentials to surface broken object-level
-  authorization (BOLA / IDOR)
-- **`semgrep-fastapi-nextjs`** — custom static analysis rules for vulnerability patterns
-  specific to this stack: missing `Depends()` guards, permissive CORS, unscoped Pydantic
-  models, `NEXT_PUBLIC_` secret leakage
+- **[`agent-security-lab`](https://github.com/samtud05/agent-security-lab)**: indirect prompt
+  injection and excessive agency (OWASP LLM01 / LLM06) against an AI shop assistant. A vulnerable
+  agent, a secured agent with least-privilege tools, provenance tracking, human approval and an
+  audit log, plus exploits and tests in CI
+- **[`auditing-ai-generated-code`](https://github.com/samtud05/auditing-ai-generated-code)**: an AppSec
+  audit of an AI-generated FastAPI app. 12 findings (SQLi, BOLA, hardcoded JWT secret,
+  privilege escalation) with CVSS scores, working exploits and a remediated version
+- **[`fastapi-authz-probe`](https://github.com/samtud05/fastapi-authz-probe)**: reads an OpenAPI
+  schema and tests every endpoint with two users' credentials to surface broken object-level
+  authorization (BOLA / IDOR). Read-only by design
+- **[`semgrep-fastapi-nextjs`](https://github.com/samtud05/semgrep-fastapi-nextjs)**: custom Semgrep
+  rules for this stack: missing `Depends()` guards, permissive CORS, SQLi, JWT issues,
+  SSRF, `NEXT_PUBLIC_` secret leakage
 
 ### Focus
 
-`OWASP API Security Top 10` · `authentication & access control design` · `secure code review`
-`AWS IAM and S3 configuration` · `DAST / SAST in CI` · `threat modeling`
+`OWASP LLM Top 10` · `OWASP API Security Top 10` · `AI agent security` · `prompt injection` ·
+`authentication & access control` · `secure code review` · `SAST / DAST in CI` · `threat modeling`
 
 ### Stack
 
-Python · FastAPI · TypeScript · React · Next.js · PostgreSQL · AWS · Docker
+Python · FastAPI · LLM APIs & agents · TypeScript · React · Next.js · PostgreSQL · AWS · Docker
 
-### Writing
-
-Notes and writeups as I work through application security — see
-[`security-notes`](https://github.com/samtud05/security-notes).
-
----
-
-📍 Bengaluru, India &nbsp;·&nbsp; ✉️ tudayekar05@gmail.com
+📍 Bengaluru, India · ✉️ tudayekar05@gmail.com · [LinkedIn](https://www.linkedin.com/in/samiksha-tudayekar11)
